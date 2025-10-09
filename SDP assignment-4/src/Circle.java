@@ -1,0 +1,14 @@
+class Circle extends Shape {
+    double x, y, radius;
+
+    public Circle(double x, double y, double radius, Renderer renderer) {
+        super(renderer);
+        this.x = x;
+        this.y = y;
+        this.radius = radius;
+    }
+
+    public void draw() {
+        renderer.renderCircle(x, y, radius);
+    }
+}
